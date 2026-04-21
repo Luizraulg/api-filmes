@@ -81,11 +81,12 @@ Corpo da requisição (JSON):
 Resposta esperada:
 ```bash
 {
-  "id": 1,
+  
   "titulo": "Interestelar",
   "diretor": "Christopher Nolan",
   "ano": 2014,
-  "genero": "Ficção científica"
+  "genero": "Ficção científica",
+  "id": 1
 }
 ```
 ### Listar filmes
